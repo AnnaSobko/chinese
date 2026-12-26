@@ -1,0 +1,10 @@
+Китайский с нуля до профи: источники и лицензии
+
+Записи слогов и слов: Audio-CMN (https://github.com/hugolpz/audio-cmn/), CC BY-SA 4.0, 2015. Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Записи обрезаны, выровнены по громкости и пережаты; эти записи распространяются на тех же условиях CC BY-SA 4.0.
+Озвучка фраз и части слов: синтез речи Kokoro 82M v1.1-zh (Apache 2.0).
+Модель проверки речи: sherpa-onnx KWS zipformer WenetSpeech 3.3M (Apache 2.0). ONNX Runtime Web (MIT).
+Черты иероглифов: Make Me a Hanzi (Arphic Public License), Hanzi Writer (MIT).
+Списки HSK: программа экзамена 2025 года, по данным github.com/ofou/hsk.
+Переводы части слов: 大БКРС, bkrs.info.
+Шрифты: LXGW WenKai GB, Onest, Unbounded, Noto Sans SC (SIL Open Font License 1.1).
+Иллюстрации нарисованы для этого сайта.
